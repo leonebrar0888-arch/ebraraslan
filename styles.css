@@ -1,0 +1,238 @@
+body {
+    background-color: #F4EFE6;
+    color: #111111;
+    font-family: Georgia, serif;
+    text-align: center;
+    line-height: 1.7;
+    margin: 0;
+    padding: 20px 40px;
+    border-top: 5px solid #4A1C1C;
+}
+
+.anasayfa {
+    .alt-baslik {
+    color: #1F3A52;
+    letter-spacing: 1px;
+    font-size: 28px;
+    font-weight: bold;
+    margin-top: 28px;
+    margin-bottom: 12px;
+}
+    min-height: 100vh;
+    background-image: linear-gradient(rgba(244, 239, 230, 0.80), rgba(244, 239, 230, 0.80)), url("ımages/KOLAJ.png");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+}
+
+h1 {
+    color: #1F3A52;
+    letter-spacing: 3px;
+    font-size: 38px;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+h2 {
+    color: #1F3A52;
+    letter-spacing: 1px;
+    font-size: 28px;
+    font-weight: bold;
+    margin-top: 28px;
+    margin-bottom: 12px;
+}
+
+h3 {
+    color: #1F3A52;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+p {
+    color: #111111;
+    font-size: 16px;
+}
+
+a {
+    color: #4A1C1C;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.25s ease;
+}
+
+mark {
+    background-color: #E2D5C1;
+    color: #4A1C1C;
+    padding: 2px 6px;
+}
+
+.donem-tablosu {
+    border-collapse: collapse;
+    width: 100%;
+    margin: 25px auto;
+    background-color: #FFFFFF;
+    border: 2px solid #4A1C1C;
+    box-shadow: 0 6px 18px rgba(74, 28, 28, 0.12);
+}
+
+.donem-tablosu th {
+    background-color: #4A1C1C;
+    color: #F4EFE6;
+    padding: 16px 14px;
+    border: 1px solid #2C3E50;
+    font-size: 14px;
+    letter-spacing: 0.8px;
+}
+
+.donem-tablosu td {
+    padding: 14px;
+    border: 1px solid #D6CCC2;
+    color: #2C3E50;
+    text-align: center;
+    line-height: 1.5;
+}
+
+.donem-tablosu td:first-child {
+    color: #4A1C1C;
+    font-weight: bold;
+    background-color: rgba(74, 28, 28, 0.04);
+}
+
+.donem-tablosu tr:nth-child(even) td {
+    background-color: #F4EFE6;
+}
+
+.donem-tablosu tr:hover td {
+    background-color: #2C3E50;
+    color: #F4EFE6;
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+
+.arama-kutusu {
+    display: inline-flex;
+    border-radius: 20px;
+    overflow: hidden;
+    border: 1px solid #4A1C1C;
+    background-color: #FFFFFF;
+}
+
+.arama-kutusu input[type="text"] {
+    padding: 8px 14px;
+    border: none;
+    outline: none;
+    background-color: transparent;
+    color: #2C3E50;
+    font-size: 13px;
+    width: 190px;
+}
+
+.arama-kutusu input[type="submit"] {
+    padding: 8px 18px;
+    background-color: #4A1C1C;
+    color: #F4EFE6;
+    border: none;
+    cursor: pointer;
+    font-size: 12px;
+    letter-spacing: 0.8px;
+    text-transform: uppercase;
+    transition: 0.25s ease;
+}
+
+.arama-kutusu input[type="submit"]:hover {
+    background-color: #2C3E50;
+}
+
+.iletisim-duzeni {
+    background-color: #FFFFFF;
+    border: 1px solid #E2D9CC;
+    border-top: 4px solid #4A1C1C;
+    box-shadow: 0 10px 30px rgba(74, 28, 28, 0.08);
+    border-radius: 6px;
+    margin: 20px auto;
+    width: 100%;
+    overflow: hidden;
+}
+
+.iletisim-duzeni td {
+    padding: 35px 40px;
+}
+
+.iletisim-duzeni h2 {
+    color: #4A1C1C;
+    font-size: 24px;
+    letter-spacing: 0.5px;
+    margin-bottom: 10px;
+    text-align: left;
+}
+
+.iletisim-duzeni h3 {
+    color: #2C3E50;
+    font-size: 15px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-bottom: 1px solid #E2D9CC;
+    padding-bottom: 6px;
+    margin-top: 20px;
+    margin-bottom: 12px;
+    text-align: left;
+}
+
+.iletisim-duzeni p {
+    text-align: left;
+    line-height: 1.7;
+    color: #111111;
+    font-size: 14px;
+}
+
+.form-alani {
+    background-color: #FAF7F2;
+    border-left: 1px solid #E2D9CC;
+}
+
+.form-girdi {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px 12px;
+    margin-top: 6px;
+    border: 1px solid #D6CCC2;
+    border-radius: 4px;
+    background-color: #FFFFFF;
+    color: #2C3E50;
+    font-size: 14px;
+    outline: none;
+    transition: 0.2s ease;
+}
+
+.form-girdi:focus {
+    border-color: #4A1C1C;
+    box-shadow: 0 0 0 2px rgba(74, 28, 28, 0.12);
+}
+
+.form-buton {
+    background-color: #4A1C1C;
+    color: #F4EFE6;
+    padding: 12px 32px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 13px;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    transition: 0.25s ease;
+    margin-top: 8px;
+}
+
+.form-buton:hover {
+    background-color: #2C3E50;
+}
+.alt-imza {
+    text-align: right;
+    color: #4A1C1C;
+    font-size: 13px;
+    margin-top: 40px;
+    padding-top: 12px;
+    border-top: 1px solid #D6CCC2;
+    letter-spacing: 0.5px;
+}
