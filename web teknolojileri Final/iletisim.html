@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>İLETİŞİM | Mitolojinin İzinde</title>
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+
+    <div class="ust-bar">
+        <table>
+            <tr>
+                <td style="text-align: left;">
+                    <a class="logo" href="index.html">MİTOLOJİNİN İZİNDE</a>
+                </td>
+                <td class="menu-kutusu">
+                    <ul class="menu">
+                        <li><a href="index.html">Ana Sayfa</a></li>
+                        <li><a href="tanrilar.html">Tanrılar</a></li>
+                        <li><a href="anlatilar.html">Anlatılar</a></li>
+                        <li><a href="sanatcilar.html">Sanatçılar</a></li>
+                        <li><a class="active" href="iletisim.html">İletişim</a></li>
+                    </ul>
+                </td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="icerik">
+        <p class="ust-etiket" style="text-align: center;">SORULAR &bull; ÖNERİLER &bull; PROJE BİLGİLERİ</p>
+        <h1 class="sayfa-baslik">İLETİŞİM</h1>
+        <p class="alt-slogan">Sergi, eserler veya proje hakkında görüş ve önerilerinizi bizimle paylaşabilirsiniz</p>
+
+        <table class="iletisim-tablo">
+            <tr>
+                <td class="iletisim-sol">
+                    <h2 class="bolum-baslik">Proje Bilgileri</h2>
+                    <p class="iletisim-yazi">Mitolojinin İzinde, Antik Yunan mitolojisi ve sanat tarihinin başyapıtlarını bir araya getiren dijital bir müze kataloğu projesidir.</p>
+
+                    <div class="bilgi-kutusu">
+                        <h3>BÖLÜM &amp; DERS</h3>
+                        <p>Görsel İletişim Tasarımı<br>Web Teknolojileri Dersi Projesi</p>
+                    </div>
+
+                    <div class="bilgi-kutusu">
+                        <h3>E-POSTA</h3>
+                        <p>info@mitolojininizinde.com</p>
+                    </div>
+
+                    <div class="bilgi-kutusu">
+                        <h3>KONUM</h3>
+                        <p>Düzce Üniversitesi<br>Sanat, Tasarım ve Mimarlık Fakültesi</p>
+                    </div>
+                </td>
+                <td class="iletisim-sag">
+                    <h2 class="bolum-baslik" style="margin-bottom: 24px;">Mesaj Gönderin</h2>
+                    <form class="iletisim-form" id="mesajFormu" onsubmit="mesajGonder(event)">
+                        <label for="adsoyad">AD SOYAD</label>
+                        <input type="text" id="adsoyad" name="adsoyad" placeholder="Adınız ve soyadınız" required>
+
+                        <label for="eposta">E-POSTA</label>
+                        <input type="email" id="eposta" name="eposta" placeholder="ornek@mail.com" required>
+
+                        <label for="konu">KONU</label>
+                        <input type="text" id="konu" name="konu" placeholder="Mesajınızın konusu" required>
+
+                        <label for="mesaj">MESAJINIZ</label>
+                        <textarea id="mesaj" name="mesaj" rows="5" placeholder="Görüş, öneri veya sorularınızı yazabilirsiniz..." required></textarea>
+
+                        <button type="submit" class="bordo-buton">MESAJ GÖNDER &rarr;</button>
+                        <p id="gonderimBilgisi" class="gonderim-bilgisi"></p>
+                    </form>
+                </td>
+            </tr>
+        </table>
+        <p class="imza">Tasarlayan ve Hazırlayan: <span>Ebrar Aslan</span></p>
+    </div>
+
+    <div class="alt-bilgi">
+        <p>Görsel İletişim Tasarımı &bull; Web Teknolojileri Web Site Tasarım Projesi</p>
+    </div>
+
+    <script>
+        function mesajGonder(event) {
+            event.preventDefault();
+            document.getElementById("gonderimBilgisi").innerText = "Mesajınız başarıyla iletildi. Teşekkür ederiz!";
+            document.getElementById("mesajFormu").reset();
+        }
+    </script>
+
+</body>
+</html>
