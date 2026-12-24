@@ -3,56 +3,125 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SANATIN İZİNDE</title>
-    <link rel="icon" type="image/png" href="ımages/ıkon.png">
-    <link rel="stylesheet" href="styles.css">
+    <title>MİTOLOJİNİN İZİNDE | Ana Sayfa</title>
+    <link rel="stylesheet" href="styles/style.css">
 </head>
-<body class="anasayfa">
+<body>
 
-    <table width="100%" cellpadding="10" border="0">
-        <tr>
-            <td width="20%" align="left" valign="middle">
-                <img src="ımages/logo.png" alt="Sanatın İzinde Logo" width="55" height="55">
-            </td>
-            <td width="60%" align="center" valign="middle">
-                <h1>SANATIN İZİNDE</h1>
-            </td>
-            <td width="20%"></td>
-        </tr>
-    </table>
+    <div class="ust-bar">
+        <br>
+        <form class="arama-formu" action="https://www.google.com/search" method="get" target="_blank">
+    <input type="text" name="q" placeholder="Mit ara..." required>
+    <button type="submit">ARA</button>
+</form>
+        <br><br>
+        <table>
+            <tr>
+                <td style="text-align: left;">
+                    <a class="logo" href="index.html">MİTOLOJİNİN İZİNDE</a>
+                </td>
+                <td class="menu-kutusu">
+                    <ul class="menu">
+                        <li><a class="active" href="index.html">Ana Sayfa</a></li>
+                        <li><a href="tanrilar.html">Tanrılar</a></li>
+                        <li><a href="anlatilar.html">Anlatılar</a></li>
+                        <li><a href="sanatcilar.html">Sanatçılar</a></li>
+                        <li><a href="iletisim.html">İletişim</a></li>
+                    </ul>
+                </td>
+            </tr>
+        </table>
+    </div>
 
-    <table border="1" width="100%">
-        <tr>
-            <th><a href="index.html">Anasayfa</a></th>
-            <th><a href="unlueserler.html">Ünlü Eserler</a></th>
-            <th><a href="sanatcilar.html">Sanatçılar</a></th>
-            <th><a href="sanatdonmleri.html">Sanat Dönemleri</a></th>
-            <th><a href="iletisim.html">İletişim</a></th>
-        </tr>
-    </table>
+    <div class="icerik">
+        <table class="vitrin-tablo">
+            <tr>
+                <td class="vitrin-sol">
+                    <p class="ust-etiket">&mdash; ÜNLÜ ESER</p>
+                    <h1 class="vitrin-baslik">Zincire Vurulmuş<br><em>Prometheus</em></h1>
+                    <p class="vitrin-alt">Peter Paul Rubens, 1611–1618</p>
+                    <p class="vitrin-aciklama">
+                        Ateşi tanrılardan çalıp insanlığa armağan eden Titan Prometheus'un Kafkas Dağları'nda geçirdiği ebedi cezayı konu alan Barok dönemin en dramatik başyapıtlarından biri.
+                    </p>
+                    <a class="bordo-buton" href="anlatilar.html">Eseri İncele &nearr;</a>
+                </td>
+                <td class="vitrin-sag">
+                    <img class="vitrin-resim" src="ımages/zincire vurulmuş.jpg" alt="Zincire Vurulmuş Prometheus">
+                </td>
+            </tr>
+        </table>
 
-    <br><br><br><br>
+        <table class="bolum-ust">
+            <tr>
+                <td>
+                    <h2 class="bolum-baslik">Ünlü Mitolojik Eserler</h2>
+                </td>
+                <td style="text-align: right;">
+                    <a class="tumunu-gor" href="tanrilar.html">Tümünü Gör &nearr;</a>
+                </td>
+            </tr>
+        </table>
 
-  <p class="alt-baslik">Dünya sanat tarihine yön vermiş ünlü eserlerin ve ressamların izini sürüyoruz.</p>  
-       <strong>Sanat, insanın kendini ve çevresindeki dünyayı anlatma isteğiyle birlikte doğmuş, kelimelerin
-        yetmediği yerde duyguların, düşüncelerin ve hayal gücünün ortak dili olmuştur. Tarih öncesi
-        çağlarda mağara duvarlarına çizilen ilk basit figürlerle başlayan bu büyük serüven, zamanla
-        insanlığın birikimiyle büyümüş; taşlara oyulan heykellere, tapınakların duvarlarını süsleyen
-        fresklere ve tuvallerde ölümsüzleşen eşsiz tablolara dönüşmüştür. Her dönemde sanatçılar,
-        içinde yaşadıkları çağın acılarını, sevinçlerini, umutlarını ve arayışlarını kendi fırçalarıyla
-        kayda geçirerek bizlere geçmişten bugüne uzanan canlı bir miras bırakmıştır. Rönesans'ın zarif
-        dengesinden Barok döneminin güçlü ışık oyunlarına, Empesyonizm'in renk cümbüşünden modern sanatın
-        cesur çizgilerine kadar her akım, insan ruhunun farklı bir yüzünü ortaya koymuştur. </strong> 
-    </p>
+        <table class="galeri-tablo">
+            <tr>
+                <td>
+                    <img class="eser-resim" src="ımages/zeus.jpg" alt="Zeus">
+                    <h3>ZEUS</h3>
+                    <p>Göklerin ve Şimşeklerin Efendisi</p>
+                </td>
+                <td>
+                    <img class="eser-resim" src="ımages/afroditt.jpg" alt="Afrodit">
+                    <h3>AFRODİT</h3>
+                    <p>Aşk ve Güzellik Tanrıçası</p>
+                </td>
+                <td>
+                    <img class="eser-resim" src="ımages/appolon.jpg" alt="Apollon">
+                    <h3>APOLLON</h3>
+                    <p>Işık, Müzik ve Kehanet</p>
+                </td>
+            </tr>
+        </table>
 
-    <h2>Sanatın İzinde Neler Var?</h2>
+        <table class="bolum-ust">
+            <tr>
+                <td>
+                    <h2 class="bolum-baslik">Müze Bölümleri</h2>
+                </td>
+            </tr>
+        </table>
 
-    <p>
-        <strong>Sanat, dünyaya farklı bir pencereden bakmayı ve sıradan olanın içindeki güzelliği görmeyi sağlar.<br>
-        Bu sitede, insanlık tarihine iz bırakmış ölümsüz eserlerin ardındaki hikâyelere birlikte tanıklık ediyoruz.</strong>
-    </p>
+        <table class="rehber-tablo">
+            <tr>
+                <th>BÖLÜM</th>
+                <th>AÇIKLAMA</th>
+                <th>BAĞLANTI</th>
+            </tr>
+            <tr>
+                <td>Olimpos Tanrıları</td>
+                <td>Antik Yunan panteonunun 12 büyük tanrısı ve sanat tarihindeki tasvirleri.</td>
+                <td><a href="tanrilar.html">İncele &rarr;</a></td>
+            </tr>
+            <tr>
+                <td>Mitolojik Anlatılar</td>
+                <td>Efsanelere konu olmuş trajik aşklar, cezalar ve kahramanlık hikâyeleri.</td>
+                <td><a href="anlatilar.html">İncele &rarr;</a></td>
+            </tr>
+            <tr>
+                <td>Sanatçılar</td>
+                <td>Mitolojiyi tuvale ve mermere aktaran Rönesans ve Barok ustaları.</td>
+                <td><a href="sanatcilar.html">İncele &rarr;</a></td>
+            </tr>
+            <tr>
+                <td>İletişim</td>
+                <td>Proje bilgileri ve ziyaretçi mesaj formu.</td>
+                <td><a href="iletisim.html">İncele &rarr;</a></td>
+            </tr>
+        </table>
+    </div>
 
-    <strong><p>Sanat dolu bu yolculukta keyifli keşifler dileriz.</p>
-</strong>
+    <div class="alt-bilgi">
+        <p>Görsel İletişim Tasarımı &bull; Web Teknolojileri Web Site Tasarım Projesi</p>
+    </div>
+
 </body>
 </html>
